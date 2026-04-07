@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BarberPro | Login</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card">
+      <h1>BarberPro</h1>
+      <p class="subtitle">Sistema de agendamento para barbearia</p>
+
+      <div class="tabs">
+        <button id="tab-login" class="tab active">Entrar</button>
+        <button id="tab-register" class="tab">Cadastrar</button>
+      </div>
+
+      <form id="login-form" class="form active">
+        <label for="login-email">E-mail</label>
+        <input id="login-email" type="email" required placeholder="Digite seu e-mail" />
+
+        <label for="login-password">Senha</label>
+        <input id="login-password" type="password" required minlength="6" placeholder="Digite sua senha" />
+
+        <button type="submit" class="btn-primary">Entrar</button>
+      </form>
+
+      <form id="register-form" class="form hidden">
+        <label for="register-name">Nome</label>
+        <input id="register-name" type="text" required placeholder="Digite seu nome" />
+
+        <label for="register-phone">Telefone</label>
+        <input id="register-phone" type="text" required placeholder="(62) 99999-9999" />
+
+        <label for="register-email">E-mail</label>
+        <input id="register-email" type="email" required placeholder="Digite seu e-mail" />
+
+        <label for="register-password">Senha</label>
+        <input id="register-password" type="password" required minlength="6" placeholder="Mínimo 6 caracteres" />
+
+        <label for="register-role">Perfil</label>
+        <select id="register-role" required>
+          <option value="client">Cliente</option>
+          <option value="admin">Administrador</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Cadastrar</button>
+      </form>
+
+      <div id="feedback" class="feedback"></div>
+
+      <section class="hint-box">
+        <h2>Acesso para demo</h2>
+        <p><strong>Admin:</strong> admin@barberpro.com / 123456</p>
+        <p><strong>Cliente:</strong> cliente@barberpro.com / 123456</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/login.js"></script>
+</body>
+</html>

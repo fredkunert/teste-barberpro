@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BarberPro | Novo Agendamento</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h1>BarberPro</h1>
+      <p id="user-info"></p>
+
+      <nav>
+        <a class="nav-btn" href="./dashboard.html" id="nav-dashboard">Agendamentos</a>
+        <a class="nav-btn" href="./novo-servico.html" id="nav-service">Novo serviço</a>
+        <a class="nav-btn active" href="./novo-agendamento.html" id="nav-new-appointment">Novo agendamento</a>
+      </nav>
+
+      <button id="logout-btn" class="btn-danger full-width">Sair</button>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h2>Novo agendamento</h2>
+        <div id="feedback" class="feedback"></div>
+      </header>
+
+      <section class="appointment-page-grid">
+        <div class="panel">
+          <div class="modal-content form-panel">
+            <form id="appointment-form">
+              <label for="appointment-service">Serviço</label>
+              <select id="appointment-service" required></select>
+
+              <label for="appointment-date">Data</label>
+              <input id="appointment-date" type="date" required />
+
+              <label for="appointment-time">Horário</label>
+              <input id="appointment-time" type="time" required />
+
+              <label for="appointment-notes">Observações</label>
+              <textarea id="appointment-notes"></textarea>
+
+              <div class="modal-actions">
+                <a href="./novo-agendamento.html" class="btn-secondary" style="text-decoration:none;">Cancelar</a>
+                <button type="submit" class="btn-primary">Salvar agendamento</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="list-card">
+            <h3>Meus agendamentos</h3>
+            <div id="client-appointments-list" class="client-appointments-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="./js/novo-agendamento.js"></script>
+</body>
+</html>
